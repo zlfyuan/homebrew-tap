@@ -1,9 +1,9 @@
 cask "chatvault" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.0"
-  sha256 arm:   "76520c081dbfb305f71c36a56e1241f3f9c8fecce052c0e46d188708c67a9956",
-         intel: "c6c5dedf14b36b0e65fd8f8971f8f02a6aa08b2d1fda7884001a9b65c555c89c"
+  version "0.1.1"
+  sha256 arm:   "d91312f2e5d2d561d498d4e4d6cd743ab5b2b2bc4e3c03dbb75f3e31f023b8e6",
+         intel: "db1e41ad5630b74e5ce4837cf3a24d206e3844e3f293cbcbc35640c0ef3c5ae5"
 
   url "https://github.com/zlfyuan/en_chat_vault_release_repo/releases/download/v#{version}/ChatVault_#{version}_#{arch}.dmg",
       verified: "github.com/zlfyuan/en_chat_vault_release_repo/"
